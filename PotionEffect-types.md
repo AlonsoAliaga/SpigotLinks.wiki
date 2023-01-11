@@ -1,8 +1,8 @@
 [![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
-# **🦄 EntityTypes 🐲**
-Here you have a list of available entity types per version!
+# **🦄 PotionEffecct types 🐲**
+Here you have a list of available potion effect types per version!
 \
-You should be able to use entity types available if you are using an specific version.
+You should be able to use potion effect types available if you are using an specific version.
 
 🔹 **[1.7.10 EntityTypes](https://helpch.at/docs/1.7.10/org/bukkit/potion/PotionEffectType.html)**\
 🔹 **[1.8.8 EntityTypes](https://helpch.at/docs/1.8.8/org/bukkit/potion/PotionEffectType.html)**\
