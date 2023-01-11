@@ -1,3 +1,4 @@
+[![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
 # **🎵 Sounds 🎶**
 Here you have a list of available sounds per version!
 \
