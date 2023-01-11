@@ -4,6 +4,8 @@
 + [Effects/Particles](https://github.com/AlonsoAliaga/SpigotLinks/wiki/Effects-Particles)
 + [Sounds](https://github.com/AlonsoAliaga/SpigotLinks/wiki/Sounds)
 + [EntityTypes](https://github.com/AlonsoAliaga/SpigotLinks/wiki/EntityTypes)
++ [Enchantments](https://github.com/AlonsoAliaga/SpigotLinks/wiki/Enchantments)
++ [PotionEffect types](https://github.com/AlonsoAliaga/SpigotLinks/wiki/PotionEffect-types)
 + [FireworkEffect types](https://github.com/AlonsoAliaga/SpigotLinks/wiki/FireworkEffect-types)
 ## Useful links
 + [HEX Generator](https://alonsoaliaga.com/hex)
