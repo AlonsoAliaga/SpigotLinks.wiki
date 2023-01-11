@@ -1,4 +1,4 @@
-# **💎 Sounds 💎**
+# **💎 Materials 💎**
 Here you have a list of available materials per version!
 \
 You should be able to use materials available if you are using an specific version.
