@@ -1,3 +1,4 @@
+[![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
 # **🎇 Firework effects types 🎆**
 Here you have a list of available firework effects types per version!
 \
