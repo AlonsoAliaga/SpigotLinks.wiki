@@ -1,5 +1,5 @@
 [![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
-# **🦄 Enchantments 🐲**
+# **🏹 Enchantments ⚔**
 Here you have a list of available enchantments per version!
 \
 You should be able to use enchantments available if you are using an specific version.
