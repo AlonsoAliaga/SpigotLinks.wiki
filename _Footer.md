@@ -1,1 +1,1 @@
-Permanent link: https://alonsoaliaga.com/SpigotLinks
+🎁 Sharing is caring. Let others know about this using **https://alonsoaliaga.com/SpigotLinks**
