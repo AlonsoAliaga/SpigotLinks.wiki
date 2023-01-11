@@ -1,3 +1,4 @@
+[![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
 # **🦄 EntityTypes 🐲**
 Here you have a list of available entity types per version!
 \
