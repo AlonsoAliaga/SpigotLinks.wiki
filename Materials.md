@@ -1,3 +1,4 @@
+[![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
 # **💎 Materials 💎**
 Here you have a list of available materials per version!
 \
