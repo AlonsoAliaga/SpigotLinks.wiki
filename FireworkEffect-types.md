@@ -1,4 +1,4 @@
-# **🎵 Firework effects types 🎶**
+# **🎇 Firework effects types 🎆**
 Here you have a list of available firework effects types per version!
 \
 You should be able to use firework effects types available if you are using an specific version.
