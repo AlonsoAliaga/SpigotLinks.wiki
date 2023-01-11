@@ -1,3 +1,4 @@
+[![Logo](https://i.imgur.com/ot4gOdS.png)](https://alonsoaliaga.com/discord)
 # **✨ Effects and particles ✨**
 Here you have a list of available effects/particles per version!
 \
